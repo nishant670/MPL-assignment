@@ -1,3 +1,34 @@
+The purpose of this assignment was to implement a small, functional React.js application
+
+The application needed to demonstrate:
+• Responsive layouts.
+• Form validation (login, employee form).
+• API data integration with sorting, searching, and pagination.
+• Single Page Application (SPA) navigation without full page reloads.
+
+Requirements from the Document 1. Login Screen
+• Centered login box.
+• Mandatory username (valid email) and password fields.
+• Password must be at least 8 characters long, containing letters, at least one numeric digit, and at least one alphanumeric character. 2. Form Validation Page
+• Responsive layout.
+• All fields mandatory.
+• Email must be valid.
+• Mobile must accept only digits (0–9).
+• On submit, print form data in JSON format. 3. User Table List Page
+• Fetch and display data from:
+https://5b5cb0546a725000148a67ab.mockapi.io/api/v1/users
+
+• Responsive table layout.
+• Show ID, Created Date, Name, and Avatar.
+• Column-wise sorting.
+• Search field for filtering results.
+• Pagination support.
+
+4. Navigation Requirement
+   • Use React.js.
+   • Left-side menu with “Employee Form” and “Table View” links.
+   • Clicking a menu link reloads only the right-side content (SPA behavior).
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
